@@ -1,3 +1,3 @@
 [submodule "external/A-star-pathfinding"]
 	path = external/A-star-pathfinding
-	url = https://github.com/PabloMoredaCE/A-star-pathfinding.git
+	url = https://github.com/PabloMoredaCE/astar-cpp.git
